@@ -1,103 +1,57 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="PANELIN — produtos de alumínio para sua cozinha. Conheça nosso catálogo e peça pelo WhatsApp.">
-  <title>PANELIN | Produtos de alumínio</title>
-  <style>
-    :root{--ink:#202522;--green:#315b49;--sage:#e9eee9;--cream:#faf9f5;--gold:#c49a55;--muted:#68716b}
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
-    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-    header{background:#fff;border-bottom:1px solid #e8e8e2;position:sticky;top:0;z-index:5}
-    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{font-size:26px;font-weight:900;letter-spacing:2px;color:var(--green)}
-    .brand small{display:block;font-size:9px;letter-spacing:3px;color:var(--muted);font-weight:600}
-    nav{display:flex;gap:24px;font-size:14px;font-weight:700}nav a:hover{color:var(--green)}
-    .btn{display:inline-block;background:var(--green);color:#fff;padding:13px 20px;border-radius:7px;font-weight:700;border:0;cursor:pointer}
-    .btn:hover{background:#244536}.btn.light{background:#fff;color:var(--green);border:1px solid #d7dfd8}
-    .hero{padding:76px 0 70px;background:linear-gradient(115deg,#e9eee9 0%,#f7f6f0 62%,#f0e8d9 100%)}
-    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
-    .eyebrow{text-transform:uppercase;letter-spacing:3px;color:var(--green);font-size:12px;font-weight:800}
-    h1{font-size:clamp(38px,5.2vw,62px);line-height:1.05;margin:15px 0 20px;letter-spacing:-1.5px}
-    .hero p{font-size:18px;color:#505b54;max-width:540px;margin-bottom:28px}
-    .hero-art{min-height:330px;border-radius:18px;background:linear-gradient(145deg,#d8dfd8,#f8f5ec);display:flex;align-items:center;justify-content:center;padding:30px;box-shadow:0 18px 45px #253b2b18}
-    .pots{width:100%;max-width:430px;text-align:center;color:var(--green)}
-    .pots .symbol{font-size:110px;line-height:1.2}
-    .pots strong{display:block;font-size:15px;letter-spacing:4px}
-    section{padding:66px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 34px}
-    h2{font-size:34px;line-height:1.15;margin:8px 0 12px}
-    .section-head p{color:var(--muted);margin:0}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-    .product{background:#fff;border:1px solid #e8e9e3;border-radius:13px;overflow:hidden}
-    .product-visual{height:190px;background:var(--sage);display:flex;align-items:center;justify-content:center;color:var(--green);font-size:66px}
-    .product-body{padding:20px}.product h3{margin:0 0 8px;font-size:19px}
-    .product p{color:var(--muted);font-size:14px;min-height:44px;margin:0 0 18px}
-    .product .btn{width:100%;text-align:center}
-    .tag{font-size:11px;text-transform:uppercase;letter-spacing:1.4px;color:var(--green);font-weight:800}
-    .about{background:#edf1ec}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
-    .about-card{background:#fff;border-radius:14px;padding:30px;border:1px solid #e0e6df}
-    .about-card b{font-size:18px;color:var(--green)}
-    .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
-    .benefit{padding:18px;background:#fff;border-radius:10px;font-weight:700;font-size:14px}
-    .benefit span{display:block;font-size:25px;margin-bottom:8px}
-    .wholesale{background:var(--green);color:#fff;text-align:center}
-    .wholesale p{color:#e2eae4;max-width:650px;margin:0 auto 24px}
-    footer{padding:30px 0;background:#202522;color:#e8eee9;font-size:13px}
-    .footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    .wa-float{position:fixed;right:20px;bottom:20px;background:#1fa855;color:white;padding:14px 18px;border-radius:30px;font-weight:800;box-shadow:0 6px 20px #0002;z-index:10}
-    @media(max-width:760px){nav{display:none}.hero{padding:52px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-art{min-height:230px}.grid{grid-template-columns:1fr}.benefits{grid-template-columns:1fr}.section-head h2{font-size:29px}}
-  </style>
-</head>
-<body>
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#">PANELIN<small>ALUMÍNIO PARA SUA COZINHA</small></a>
-    <nav><a href="#produtos">Produtos</a><a href="#sobre">Nossa história</a><a href="#atacado">Atacado</a></nav>
-    <a class="btn" href="https://wa.me/5519997343065?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20PANELIN%20e%20quero%20conhecer%20os%20produtos.">Fale conosco</a>
-  </div>
-</header>
-
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="PANELIN — fabricação própria de produtos de alumínio. Peça pelo WhatsApp.">
+<title>PANELIN | Fabricação própria</title>
+<style>
+:root{--bg:#101010;--card:#1b1b1b;--txt:#f5f5f2;--muted:#b7b7b0;--line:#383838;--gold:#c5a66d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;background:#101010f2;border-bottom:1px solid var(--line);z-index:5}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font-size:26px;font-weight:900;letter-spacing:2px}.logo span,.gold{color:var(--gold)}.logo small{display:block;font-size:9px;letter-spacing:3px;color:var(--muted)}
+nav{display:flex;gap:22px;font-size:14px}nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#111;padding:12px 18px;border-radius:4px;font-weight:bold}.outline{background:transparent;color:#fff;border:1px solid #777}
+.hero{padding:80px 0;background:radial-gradient(ellipse at 80% 35%,#333,#101010 65%)}
+.heroGrid,.aboutGrid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.kicker{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:bold}
+h1{font-size:clamp(40px,5vw,62px);line-height:1.05;margin:14px 0}h2{font-size:34px;line-height:1.15;margin:10px 0}
+p{color:var(--muted)}.hero p{font-size:18px;max-width:550px}
+.mark{min-height:290px;border:1px solid #444;background:linear-gradient(145deg,#252525,#111);display:grid;place-items:center;text-align:center}
+.mark strong{font-size:65px;line-height:1.1;letter-spacing:-3px}.mark small{display:block;letter-spacing:4px;color:var(--muted);margin-top:15px}
+section{padding:68px 0}.head{text-align:center;max-width:650px;margin:0 auto 34px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--card);border:1px solid var(--line);padding:22px;border-radius:6px}
+.symbol{height:145px;background:#252525;display:grid;place-items:center;font-size:60px;color:var(--gold);margin-bottom:18px}
+.card h3{margin:5px 0}.card p{font-size:14px;min-height:48px}.card .btn{display:block;text-align:center}
+.about{background:#181818;border-block:1px solid #292929}.aboutBox{padding:25px;background:#202020;border:1px solid #444}
+.social{text-align:center}.socialLink{display:inline-block;border:1px solid #666;padding:12px 20px;margin-top:12px;border-radius:4px;font-weight:bold}.socialLink:hover{color:var(--gold);border-color:var(--gold)}
+.cta{text-align:center;background:#202020}.cta p{max-width:650px;margin:12px auto 24px}
+footer{padding:28px 0;border-top:1px solid var(--line);font-size:13px;color:#aaa}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.float{position:fixed;right:18px;bottom:18px;background:#25d366;color:#07150b;padding:13px 17px;border-radius:30px;font-weight:bold}
+@media(max-width:720px){nav{display:none}.heroGrid,.aboutGrid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.hero{padding:55px 0}h2{font-size:29px}}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="#">PANEL<span>IN</span><small>FABRICAÇÃO PRÓPRIA</small></a>
+<nav><a href="#produtos">Produtos</a><a href="#sobre">Sobre</a><a href="#atacado">Atacado</a><a href="#instagram">Instagram</a></nav>
+<a class="btn" href="https://wa.me/5519997343065">Fazer pedido</a></div></header>
 <main>
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="eyebrow">Bem-vindo à PANELIN</div>
-        <h1>Praticidade e tradição para a sua cozinha.</h1>
-        <p>Conheça nossa linha de produtos de alumínio. Escolha o que precisa e faça seu pedido diretamente pelo WhatsApp.</p>
-        <a class="btn" href="#produtos">Ver catálogo</a>
-        <a class="btn light" href="https://wa.me/5519997343065?text=Ol%C3%A1%2C%20quero%20fazer%20um%20pedido%20com%20a%20PANELIN.">Fazer um pedido</a>
-      </div>
-      <div class="hero-art"><div class="pots"><div class="symbol">♨</div><strong>FEITO PARA O DIA A DIA</strong></div></div>
-    </div>
-  </section>
-
-  <section id="produtos">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">Nosso catálogo</div><h2>Encontre o produto ideal</h2><p>Veja algumas das nossas linhas. Consulte cores, tamanhos, disponibilidade e valores pelo WhatsApp.</p></div>
-      <div class="grid">
-        <article class="product"><div class="product-visual">♨</div><div class="product-body"><div class="tag">Panelas</div><h3>Jogos de panelas</h3><p>Conjuntos de panelas de alumínio em diferentes tamanhos e acabamentos.</p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/5519997343065?text=Ol%C3%A1%2C%20tenho%20interesse%20nos%20jogos%20de%20panelas%20da%20PANELIN.">Consultar pelo WhatsApp</a></div></article>
-        <article class="product"><div class="product-visual">☕</div><div class="product-body"><div class="tag">Canecas</div><h3>Canecas de alumínio</h3><p>Opções para uso diário, com kits e diferentes possibilidades de compra.</p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/5519997343065?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20as%20canecas%20de%20alum%C3%ADnio.">Consultar pelo WhatsApp</a></div></article>
-        <article class="product"><div class="product-visual">◉</div><div class="product-body"><div class="tag">Formas</div><h3>Formas para pudim</h3><p>Formas de alumínio em tamanhos variados. Consulte os modelos disponíveis.</p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/5519997343065?text=Ol%C3%A1%2C%20quero%20conhecer%20as%20formas%20para%20pudim%20da%20PANELIN.">Consultar pelo WhatsApp</a></div></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="about" id="sobre">
-    <div class="wrap about-grid">
-      <div><div class="eyebrow">Quem somos</div><h2>Uma marca que entende de alumínio.</h2><p>A PANELIN nasceu do trabalho com fabricação de produtos de alumínio e do compromisso de oferecer opções úteis para a cozinha e para o dia a dia.</p><p>Queremos atender tanto quem compra para casa quanto quem procura produtos em quantidade.</p></div>
-      <div class="about-card"><b>Atendimento direto e próximo</b><p>Converse com a nossa equipe, tire dúvidas sobre medidas e modelos e confirme disponibilidade antes de fechar seu pedido.</p><div class="benefits"><div class="benefit"><span>✓</span>Atendimento pelo WhatsApp</div><div class="benefit"><span>⌂</span>Produtos para o dia a dia</div><div class="benefit"><span>▤</span>Opções para atacado</div></div></div>
-    </div>
-  </section>
-
-  <section class="wholesale" id="atacado">
-    <div class="wrap"><div class="eyebrow" style="color:#d8c49d">Para comprar em quantidade</div><h2>Precisa de mais peças?</h2><p>Entre em contato para consultar condições especiais para pedidos em quantidade. Informe quais produtos procura e a quantidade desejada.</p><a class="btn light" href="https://wa.me/5519997343065?text=Ol%C3%A1%2C%20quero%20consultar%20pre%C3%A7os%20e%20condi%C3%A7%C3%B5es%20para%20compra%20em%20quantidade.">Consultar atacado</a></div>
-  </section>
+<section class="hero"><div class="wrap heroGrid"><div>
+<div class="kicker">Bem-vindo à PANELIN</div><h1>Alumínio feito para sua cozinha.</h1>
+<p>Produtos para o dia a dia, fabricação própria e atendimento direto. Conheça nosso catálogo e consulte modelos, medidas e disponibilidade.</p>
+<a class="btn" href="#produtos">Conhecer produtos</a> <a class="btn outline" href="https://www.instagram.com/panelinoficial/" target="_blank">Seguir no Instagram</a>
+</div><div class="mark"><div><strong><span class="gold">$!D</span><br>PANELIN</strong><small>PRODUTOS DE ALUMÍNIO</small></div></div></div></section>
+<section id="produtos"><div class="wrap"><div class="head"><div class="kicker">Catálogo</div><h2>Nossos produtos</h2><p>Consulte tamanhos, acabamentos, valores e disponibilidade pelo WhatsApp.</p></div>
+<div class="cards">
+<article class="card"><div class="symbol">♨</div><div class="kicker">Linha cozinha</div><h3>Jogos de panelas</h3><p>Conjuntos de panelas de alumínio em diferentes tamanhos e acabamentos.</p><a class="btn" href="https://wa.me/5519997343065?text=Quero%20consultar%20os%20jogos%20de%20panelas">Consultar produto</a></article>
+<article class="card"><div class="symbol">☕</div><div class="kicker">Linha utilidades</div><h3>Canecas de alumínio</h3><p>Canecas para uso diário e opções de kits. Consulte os modelos disponíveis.</p><a class="btn" href="https://wa.me/5519997343065?text=Quero%20consultar%20as%20canecas">Consultar produto</a></article>
+<article class="card"><div class="symbol">◉</div><div class="kicker">Linha confeitaria</div><h3>Formas para pudim</h3><p>Formas de alumínio em tamanhos variados. Consulte medidas e disponibilidade.</p><a class="btn" href="https://wa.me/5519997343065?text=Quero%20consultar%20as%20formas%20para%20pudim">Consultar produto</a></article>
+</div></div></section>
+<section class="about" id="sobre"><div class="wrap aboutGrid"><div><div class="kicker">Nossa marca</div><h2>Fabricação própria. Atendimento próximo.</h2><p>A PANELIN trabalha com produtos de alumínio para a cozinha e para o dia a dia. Nosso objetivo é aproximar quem fabrica de quem procura produtos úteis e funcionais.</p></div>
+<div class="aboutBox"><h3>Compra em quantidade?</h3><p>Consulte condições para pedidos em quantidade. Envie os produtos e as quantidades desejadas.</p><a class="btn" href="https://wa.me/5519997343065?text=Quero%20consultar%20compra%20em%20quantidade">Consultar atacado</a></div></div></section>
+<section class="social" id="instagram"><div class="wrap"><div class="kicker">Acompanhe a PANELIN</div><h2>Estamos no Instagram</h2><p>Veja novidades, produtos e publicações da nossa marca.</p><a class="socialLink" href="https://www.instagram.com/panelinoficial/" target="_blank">◎ &nbsp; @panelinoficial</a></div></section>
+<section class="cta" id="atacado"><div class="wrap"><div class="kicker">Atendimento direto</div><h2>Faça seu pedido pelo WhatsApp</h2><p>Fale com a PANELIN para consultar produtos, valores, disponibilidade e condições para compras em quantidade.</p><a class="btn" href="https://wa.me/5519997343065?text=Ol%C3%A1%2C%20quero%20fazer%20um%20pedido%20com%20a%20PANELIN">Conversar agora</a></div></section>
 </main>
-
-<footer><div class="wrap footer-row"><div><strong>PANELIN</strong><br>Produtos de alumínio para sua cozinha.</div><div>Pedidos e informações: (19) 99734-3065<br><span style="color:#aebbb1">Projeto integrante do ecossistema $!D</span></div><div>© <span id="year"></span> PANELIN</div></div></footer>
-<a class="wa-float" href="https://wa.me/5519997343065?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20PANELIN." target="_blank" rel="noopener">WhatsApp</a>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body>
-</html>
+<footer><div class="wrap foot"><div><b>PANELIN</b><br>Fabricação própria de produtos de alumínio.</div><div>WhatsApp: (19) 99734-3065<br>Instagram: @panelinoficial</div><div>© <span id="year"></span> PANELIN · Um projeto $!D</div></div></footer>
+<a class="float" href="https://wa.me/5519997343065" target="_blank">WhatsApp</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
